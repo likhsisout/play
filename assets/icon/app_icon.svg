@@ -1,0 +1,24 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1024" height="1024" viewBox="0 0 1024 1024">
+  <!-- Solid warm yellow background -->
+  <rect width="1024" height="1024" fill="#FFC93C"/>
+
+  <!-- Vinyl disc (outer) -->
+  <circle cx="512" cy="512" r="300" fill="#1A1A1A"/>
+
+  <!-- Groove rings (subtle, catchable depth without clutter) -->
+  <circle cx="512" cy="512" r="260" fill="none" stroke="#2E2E2E" stroke-width="6"/>
+  <circle cx="512" cy="512" r="220" fill="none" stroke="#2E2E2E" stroke-width="6"/>
+
+  <!-- Center label (yellow, ties to bg) -->
+  <circle cx="512" cy="512" r="130" fill="#FFC93C"/>
+
+  <!-- Play triangle inside label (optically & geometrically balanced and centered at 512, 512) -->
+  <path d="M458 462
+           Q458 450 468 456
+           L556 505
+           Q566 512 556 519
+           L468 568
+           Q458 574 458 562
+           Z"
+        fill="#1A1A1A"/>
+</svg>

@@ -1,0 +1,63 @@
+name: resonance
+description: "A new Flutter project."
+
+publish_to: 'none' # Remove this line if you wish to publish to pub.dev
+
+
+version: 1.0.0+1
+
+environment:
+  sdk: ^3.13.4
+
+dependencies:
+  flutter:
+    sdk: flutter
+  cupertino_icons: ^1.0.8
+
+  # State Management & Architecture
+  flutter_bloc: ^9.1.1
+  bloc_concurrency: ^0.3.0
+  equatable: ^2.1.0
+  get_it: ^9.3.0
+
+  # Audio Engine & Background Playback
+  simple_audio_kit: ^1.2.0
+  audio_service: ^0.18.19
+
+  # Persistence & Device Media
+  hive: ^2.2.3
+  hive_flutter: ^1.1.0
+  on_audio_query: ^2.9.0
+  permission_handler: ^11.3.1
+  path_provider: ^2.1.6
+  path: ^1.9.0
+  uuid: ^4.5.1
+
+  # Theming & Color Extraction
+  dynamic_color: ^1.7.0
+  palette_generator: ^0.3.3+7
+
+  # Material 3 Expressive Motion Physics & Design Tokens
+  expressive_m3: ^0.2.0
+  material_symbols_icons: ^4.2790.0
+  animations: ^2.0.11
+
+dev_dependencies:
+  flutter_test:
+    sdk: flutter
+  flutter_lints: ^6.0.0
+  bloc_test: ^10.0.0
+  mocktail: ^1.0.5
+  flutter_launcher_icons: ^0.14.3
+
+# For information on the generic Dart part of this file, see the
+# following page: https://dart.dev/tools/pub/pubspec
+
+# The following section is specific to Flutter packages.
+flutter:
+
+  # The following line ensures that the Material Icons font is
+  # included with your application, so that you can use the icons in
+  # the material Icons class.
+  uses-material-design: true
+
